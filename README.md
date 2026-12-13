@@ -48,7 +48,7 @@ Terraform security assessment is performed separately using Prowler's infrastruc
 
 ### Phase 1: Lab Environment Setup
 
-- Configured Kali Linux and Ubuntu virtual machines.
+- Configured Kali Linux virtual machines.
 - Established the local virtual lab environment.
 - Prepared the environment for security analysis and testing.
 
@@ -114,7 +114,6 @@ This phase did not result in a completed AI integration and is not presented as 
 ## Technologies and Tools
 
 - Kali Linux
-- Ubuntu Server
 - Python 3
 - Terraform
 - Prowler
