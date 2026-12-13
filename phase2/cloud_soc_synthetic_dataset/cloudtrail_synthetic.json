@@ -1,0 +1,5885 @@
+[
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0001",
+    "eventTime": "2026-10-24T08:01:53Z",
+    "eventSource": "sts.amazonaws.com",
+    "eventName": "GetCallerIdentity",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Identity information requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::STS::CallerIdentity",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0002",
+    "eventTime": "2026-10-24T08:02:50Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0003",
+    "eventTime": "2026-10-24T08:03:22Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0004",
+    "eventTime": "2026-10-24T08:03:54Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0005",
+    "eventTime": "2026-10-24T08:04:40Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListBuckets",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Storage bucket list requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0006",
+    "eventTime": "2026-10-24T08:04:53Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "GetRole",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:role/AppRuntimeRole",
+      "description": "Role configuration read"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::Role",
+        "ARN": "arn:aws:iam::111122223333:role/AppRuntimeRole"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0007",
+    "eventTime": "2026-10-24T08:05:26Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/support-user",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/support-user"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0008",
+    "eventTime": "2026-10-24T08:09:01Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListObjectsV2",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Objects listed in approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0009",
+    "eventTime": "2026-10-24T08:16:31Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0010",
+    "eventTime": "2026-10-24T08:22:41Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "GetRole",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:role/AppRuntimeRole",
+      "description": "Role configuration read"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::Role",
+        "ARN": "arn:aws:iam::111122223333:role/AppRuntimeRole"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0011",
+    "eventTime": "2026-10-24T08:23:01Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0012",
+    "eventTime": "2026-10-24T08:25:09Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPublicAccessBlock",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Public access block configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0013",
+    "eventTime": "2026-10-24T08:26:38Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPublicAccessBlock",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Public access block configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0014",
+    "eventTime": "2026-10-24T08:28:48Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0015",
+    "eventTime": "2026-10-24T08:31:59Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0016",
+    "eventTime": "2026-10-24T08:36:04Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0017",
+    "eventTime": "2026-10-24T08:36:34Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0018",
+    "eventTime": "2026-10-24T08:36:37Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListBuckets",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Storage bucket list requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0019",
+    "eventTime": "2026-10-24T08:37:59Z",
+    "eventSource": "sts.amazonaws.com",
+    "eventName": "GetCallerIdentity",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Identity information requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::STS::CallerIdentity",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0020",
+    "eventTime": "2026-10-24T08:38:16Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/developer02",
+      "description": "Successful console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/developer02"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0021",
+    "eventTime": "2026-10-24T08:40:28Z",
+    "eventSource": "sts.amazonaws.com",
+    "eventName": "GetCallerIdentity",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Identity information requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::STS::CallerIdentity",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0022",
+    "eventTime": "2026-10-24T08:41:45Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPublicAccessBlock",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Public access block configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0023",
+    "eventTime": "2026-10-24T08:41:49Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/support-user",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/support-user"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0024",
+    "eventTime": "2026-10-24T08:41:52Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/support-user",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/support-user"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0025",
+    "eventTime": "2026-10-24T08:42:20Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListObjectsV2",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Objects listed in approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0026",
+    "eventTime": "2026-10-24T08:43:00Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0027",
+    "eventTime": "2026-10-24T08:44:11Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0028",
+    "eventTime": "2026-10-24T08:45:02Z",
+    "eventSource": "sts.amazonaws.com",
+    "eventName": "GetCallerIdentity",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Identity information requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::STS::CallerIdentity",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0029",
+    "eventTime": "2026-10-24T08:45:03Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPublicAccessBlock",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Public access block configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0030",
+    "eventTime": "2026-10-24T08:48:37Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0031",
+    "eventTime": "2026-10-24T08:48:41Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0032",
+    "eventTime": "2026-10-24T08:48:50Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/developer02",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/developer02"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0033",
+    "eventTime": "2026-10-24T08:50:31Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPublicAccessBlock",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Public access block configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0034",
+    "eventTime": "2026-10-24T08:53:05Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "GetRole",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:role/AppRuntimeRole",
+      "description": "Role configuration read"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::Role",
+        "ARN": "arn:aws:iam::111122223333:role/AppRuntimeRole"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0035",
+    "eventTime": "2026-10-24T08:54:17Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0036",
+    "eventTime": "2026-10-24T08:54:29Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0037",
+    "eventTime": "2026-10-24T08:55:25Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListObjectsV2",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Objects listed in approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0038",
+    "eventTime": "2026-10-24T08:56:10Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0039",
+    "eventTime": "2026-10-24T08:58:04Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0040",
+    "eventTime": "2026-10-24T09:01:38Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0041",
+    "eventTime": "2026-10-24T09:02:02Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0042",
+    "eventTime": "2026-10-24T09:02:13Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0043",
+    "eventTime": "2026-10-24T09:02:18Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0044",
+    "eventTime": "2026-10-24T09:06:08Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListObjectsV2",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Objects listed in approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0045",
+    "eventTime": "2026-10-24T09:06:44Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0046",
+    "eventTime": "2026-10-24T09:07:10Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/app-runtime",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/app-runtime"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0047",
+    "eventTime": "2026-10-24T09:12:00Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "AttachUserPolicy",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.77",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "unknown-user",
+      "principalId": "SYNTHETIC:unknown-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/temp-support",
+      "description": "AdministratorAccess attached to temp-support"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/temp-support"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0048",
+    "eventTime": "2026-10-24T09:13:00Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "CreateAccessKey",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.77",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "unknown-user",
+      "principalId": "SYNTHETIC:unknown-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/temp-support",
+      "description": "New access key created for temp-support"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/temp-support"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0049",
+    "eventTime": "2026-10-24T09:13:35Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0050",
+    "eventTime": "2026-10-24T09:15:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListBuckets",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.77",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "temp-support",
+      "principalId": "SYNTHETIC:temp-support",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Bucket inventory requested after privilege change"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0051",
+    "eventTime": "2026-10-24T09:15:16Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0052",
+    "eventTime": "2026-10-24T09:15:44Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPublicAccessBlock",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Public access block configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0053",
+    "eventTime": "2026-10-24T09:16:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.77",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "temp-support",
+      "principalId": "SYNTHETIC:temp-support",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive/payroll-q3.csv",
+      "description": "Sensitive-looking object read after privilege change"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:s3:::finance-archive/payroll-q3.csv"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0054",
+    "eventTime": "2026-10-24T09:17:00Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.77",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "temp-support",
+      "principalId": "SYNTHETIC:temp-support",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/temp-support",
+      "description": "Console login failed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/temp-support"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true,
+    "errorCode": "FailedAuthentication"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0055",
+    "eventTime": "2026-10-24T09:18:08Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/ops-admin",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/ops-admin"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0056",
+    "eventTime": "2026-10-24T09:18:44Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListBuckets",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Storage bucket list requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0057",
+    "eventTime": "2026-10-24T09:19:30Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/support-user",
+      "description": "Successful console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/support-user"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0058",
+    "eventTime": "2026-10-24T09:20:46Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPublicAccessBlock",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Public access block configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0059",
+    "eventTime": "2026-10-24T09:21:07Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPublicAccessBlock",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Public access block configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0060",
+    "eventTime": "2026-10-24T09:23:28Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0061",
+    "eventTime": "2026-10-24T09:23:36Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0062",
+    "eventTime": "2026-10-24T09:26:11Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0063",
+    "eventTime": "2026-10-24T09:27:27Z",
+    "eventSource": "sts.amazonaws.com",
+    "eventName": "GetCallerIdentity",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Identity information requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::STS::CallerIdentity",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0064",
+    "eventTime": "2026-10-24T09:27:51Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0065",
+    "eventTime": "2026-10-24T09:28:12Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0066",
+    "eventTime": "2026-10-24T09:31:07Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0067",
+    "eventTime": "2026-10-24T09:35:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0068",
+    "eventTime": "2026-10-24T09:37:59Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0069",
+    "eventTime": "2026-10-24T09:39:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPublicAccessBlock",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Public access block configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0070",
+    "eventTime": "2026-10-24T09:39:18Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0071",
+    "eventTime": "2026-10-24T09:42:47Z",
+    "eventSource": "sts.amazonaws.com",
+    "eventName": "GetCallerIdentity",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Identity information requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::STS::CallerIdentity",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0072",
+    "eventTime": "2026-10-24T09:43:23Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0073",
+    "eventTime": "2026-10-24T09:47:26Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0074",
+    "eventTime": "2026-10-24T09:48:17Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0075",
+    "eventTime": "2026-10-24T09:50:55Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0076",
+    "eventTime": "2026-10-24T09:53:45Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0077",
+    "eventTime": "2026-10-24T09:53:54Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0078",
+    "eventTime": "2026-10-24T09:57:20Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListBuckets",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Storage bucket list requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0079",
+    "eventTime": "2026-10-24T09:58:00Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.240",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64)",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "Repeated failed console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true,
+    "errorCode": "FailedAuthentication"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0080",
+    "eventTime": "2026-10-24T09:58:04Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0081",
+    "eventTime": "2026-10-24T09:58:30Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.240",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64)",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "Repeated failed console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true,
+    "errorCode": "FailedAuthentication"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0082",
+    "eventTime": "2026-10-24T09:59:00Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.240",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64)",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "Repeated failed console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true,
+    "errorCode": "FailedAuthentication"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0083",
+    "eventTime": "2026-10-24T09:59:30Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.240",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64)",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "Repeated failed console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true,
+    "errorCode": "FailedAuthentication"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0084",
+    "eventTime": "2026-10-24T09:59:43Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "GetRole",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:role/AppRuntimeRole",
+      "description": "Role configuration read"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::Role",
+        "ARN": "arn:aws:iam::111122223333:role/AppRuntimeRole"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0085",
+    "eventTime": "2026-10-24T09:59:47Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0086",
+    "eventTime": "2026-10-24T10:00:00Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.240",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64)",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "Repeated failed console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true,
+    "errorCode": "FailedAuthentication"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0087",
+    "eventTime": "2026-10-24T10:00:30Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.240",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64)",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "Repeated failed console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true,
+    "errorCode": "FailedAuthentication"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0088",
+    "eventTime": "2026-10-24T10:01:00Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.240",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64)",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "Repeated failed console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true,
+    "errorCode": "FailedAuthentication"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0089",
+    "eventTime": "2026-10-24T10:01:30Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.240",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64)",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "Repeated failed console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true,
+    "errorCode": "FailedAuthentication"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0090",
+    "eventTime": "2026-10-24T10:02:11Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/app-runtime",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/app-runtime"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0091",
+    "eventTime": "2026-10-24T10:04:11Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/developer02",
+      "description": "Successful console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/developer02"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0092",
+    "eventTime": "2026-10-24T10:04:48Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0093",
+    "eventTime": "2026-10-24T10:06:10Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0094",
+    "eventTime": "2026-10-24T10:06:12Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0095",
+    "eventTime": "2026-10-24T10:08:05Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/developer02",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/developer02"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0096",
+    "eventTime": "2026-10-24T10:08:29Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0097",
+    "eventTime": "2026-10-24T10:09:03Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0098",
+    "eventTime": "2026-10-24T10:10:33Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListBuckets",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Storage bucket list requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0099",
+    "eventTime": "2026-10-24T10:11:40Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/analyst01",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/analyst01"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0100",
+    "eventTime": "2026-10-24T10:12:34Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/auditor01",
+      "description": "Successful console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/auditor01"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0101",
+    "eventTime": "2026-10-24T10:13:51Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListObjectsV2",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Objects listed in approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0102",
+    "eventTime": "2026-10-24T10:14:39Z",
+    "eventSource": "sts.amazonaws.com",
+    "eventName": "GetCallerIdentity",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Identity information requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::STS::CallerIdentity",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0103",
+    "eventTime": "2026-10-24T10:18:09Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/app-runtime",
+      "description": "Successful console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/app-runtime"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0104",
+    "eventTime": "2026-10-24T10:19:42Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0105",
+    "eventTime": "2026-10-24T10:24:25Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0106",
+    "eventTime": "2026-10-24T10:25:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "PutBucketPolicy",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Bucket policy changed to permit public read"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0107",
+    "eventTime": "2026-10-24T10:26:23Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0108",
+    "eventTime": "2026-10-24T10:27:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPolicyStatus",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Bucket public status checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0109",
+    "eventTime": "2026-10-24T10:29:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "192.0.2.199",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "unknown-external",
+      "principalId": "SYNTHETIC:unknown-external",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports/quarterly-summary.pdf",
+      "description": "Object read after simulated public exposure"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:s3:::company-reports/quarterly-summary.pdf"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0110",
+    "eventTime": "2026-10-24T10:29:30Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0111",
+    "eventTime": "2026-10-24T10:29:54Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListObjectsV2",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Objects listed in approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0112",
+    "eventTime": "2026-10-24T10:31:02Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0113",
+    "eventTime": "2026-10-24T10:32:52Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0114",
+    "eventTime": "2026-10-24T10:32:58Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0115",
+    "eventTime": "2026-10-24T10:33:35Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0116",
+    "eventTime": "2026-10-24T10:36:14Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0117",
+    "eventTime": "2026-10-24T10:36:48Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/support-user",
+      "description": "Successful console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/support-user"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0118",
+    "eventTime": "2026-10-24T10:37:51Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListBuckets",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Storage bucket list requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0119",
+    "eventTime": "2026-10-24T10:38:35Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0120",
+    "eventTime": "2026-10-24T10:38:54Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0121",
+    "eventTime": "2026-10-24T10:39:55Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0122",
+    "eventTime": "2026-10-24T10:41:19Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0123",
+    "eventTime": "2026-10-24T10:43:57Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPublicAccessBlock",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Public access block configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0124",
+    "eventTime": "2026-10-24T10:45:04Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "GetRole",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:role/AppRuntimeRole",
+      "description": "Role configuration read"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::Role",
+        "ARN": "arn:aws:iam::111122223333:role/AppRuntimeRole"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0125",
+    "eventTime": "2026-10-24T10:45:22Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0126",
+    "eventTime": "2026-10-24T10:47:49Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0127",
+    "eventTime": "2026-10-24T10:48:44Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0128",
+    "eventTime": "2026-10-24T10:54:14Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListBuckets",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Storage bucket list requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0129",
+    "eventTime": "2026-10-24T10:54:35Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/support-user",
+      "description": "Successful console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/support-user"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0130",
+    "eventTime": "2026-10-24T10:54:58Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0131",
+    "eventTime": "2026-10-24T10:55:00Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "PutUserPolicy",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/backup-service",
+      "description": "Policy updated to allow deletion of backup objects"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/backup-service"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0132",
+    "eventTime": "2026-10-24T10:55:33Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "GetRole",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:role/AppRuntimeRole",
+      "description": "Role configuration read"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::Role",
+        "ARN": "arn:aws:iam::111122223333:role/AppRuntimeRole"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0133",
+    "eventTime": "2026-10-24T10:56:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "DeleteObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive/backup-0.tar",
+      "description": "Backup object deletion attempt after policy change"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:s3:::finance-archive/backup-0.tar"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0134",
+    "eventTime": "2026-10-24T10:57:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "DeleteObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive/backup-1.tar",
+      "description": "Backup object deletion attempt after policy change"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:s3:::finance-archive/backup-1.tar"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0135",
+    "eventTime": "2026-10-24T10:58:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "DeleteObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive/backup-2.tar",
+      "description": "Backup object deletion attempt after policy change"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:s3:::finance-archive/backup-2.tar"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0136",
+    "eventTime": "2026-10-24T10:59:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "DeleteObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive/backup-3.tar",
+      "description": "Backup object deletion attempt after policy change"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:s3:::finance-archive/backup-3.tar"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0137",
+    "eventTime": "2026-10-24T11:00:17Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPublicAccessBlock",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Public access block configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0138",
+    "eventTime": "2026-10-24T11:01:20Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListObjectsV2",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Objects listed in approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0139",
+    "eventTime": "2026-10-24T11:04:43Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0140",
+    "eventTime": "2026-10-24T11:07:07Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0141",
+    "eventTime": "2026-10-24T11:09:11Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "GetRole",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:role/AppRuntimeRole",
+      "description": "Role configuration read"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::Role",
+        "ARN": "arn:aws:iam::111122223333:role/AppRuntimeRole"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0142",
+    "eventTime": "2026-10-24T11:09:28Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "GetRole",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:role/AppRuntimeRole",
+      "description": "Role configuration read"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::Role",
+        "ARN": "arn:aws:iam::111122223333:role/AppRuntimeRole"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0143",
+    "eventTime": "2026-10-24T11:12:14Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0144",
+    "eventTime": "2026-10-24T11:12:51Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0145",
+    "eventTime": "2026-10-24T11:13:09Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0146",
+    "eventTime": "2026-10-24T11:14:21Z",
+    "eventSource": "cloudtrail.amazonaws.com",
+    "eventName": "LookupEvents",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Audit events queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::CloudTrail::Event",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0147",
+    "eventTime": "2026-10-24T11:16:13Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListBuckets",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Storage bucket list requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0148",
+    "eventTime": "2026-10-24T11:17:08Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0149",
+    "eventTime": "2026-10-24T11:18:00Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "AttachUserPolicy",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/developer02",
+      "description": "Approved read-only policy attached during scheduled change CHG-1042"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/developer02"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0150",
+    "eventTime": "2026-10-24T11:18:12Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListBuckets",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Storage bucket list requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0151",
+    "eventTime": "2026-10-24T11:19:00Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "CreateAccessKey",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/developer02",
+      "description": "Credential rotation performed under approved ticket CHG-1042"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/developer02"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0152",
+    "eventTime": "2026-10-24T11:19:41Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListBuckets",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Storage bucket list requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0153",
+    "eventTime": "2026-10-24T11:20:00Z",
+    "eventSource": "sts.amazonaws.com",
+    "eventName": "GetCallerIdentity",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "developer02",
+      "description": "Developer verified identity after scheduled rotation"
+    },
+    "resources": [
+      {
+        "type": "AWS::STS::CallerIdentity",
+        "ARN": "developer02"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0154",
+    "eventTime": "2026-10-24T11:21:21Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0155",
+    "eventTime": "2026-10-24T11:22:03Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "developer02",
+      "principalId": "SYNTHETIC:developer02",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/developer02",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/developer02"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0156",
+    "eventTime": "2026-10-24T11:22:50Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0157",
+    "eventTime": "2026-10-24T11:22:51Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "backup-service",
+      "principalId": "SYNTHETIC:backup-service",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0158",
+    "eventTime": "2026-10-24T11:26:19Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/ops-admin",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/ops-admin"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0159",
+    "eventTime": "2026-10-24T11:26:47Z",
+    "eventSource": "sts.amazonaws.com",
+    "eventName": "GetCallerIdentity",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Identity information requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::STS::CallerIdentity",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0160",
+    "eventTime": "2026-10-24T11:29:51Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/app-runtime",
+      "description": "Successful console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/app-runtime"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0161",
+    "eventTime": "2026-10-24T11:30:35Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketEncryption",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "auditor01",
+      "principalId": "SYNTHETIC:auditor01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Bucket encryption configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0162",
+    "eventTime": "2026-10-24T11:31:17Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetObject",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Object read from approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Object",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0163",
+    "eventTime": "2026-10-24T11:31:24Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "GetRole",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:role/AppRuntimeRole",
+      "description": "Role configuration read"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::Role",
+        "ARN": "arn:aws:iam::111122223333:role/AppRuntimeRole"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0164",
+    "eventTime": "2026-10-24T11:31:41Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "analyst01",
+      "principalId": "SYNTHETIC:analyst01",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0165",
+    "eventTime": "2026-10-24T11:34:30Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0166",
+    "eventTime": "2026-10-24T11:35:00Z",
+    "eventSource": "sts.amazonaws.com",
+    "eventName": "AssumeRole",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "192.0.2.199",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "unknown-user",
+      "principalId": "SYNTHETIC:unknown-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:role/AppRuntimeRole",
+      "description": "Role assumed from unusual source"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::Role",
+        "ARN": "arn:aws:iam::111122223333:role/AppRuntimeRole"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0167",
+    "eventTime": "2026-10-24T11:35:40Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "192.0.2.199",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "unknown-user",
+      "principalId": "SYNTHETIC:unknown-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried after role assumption"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0168",
+    "eventTime": "2026-10-24T11:35:49Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "GetRole",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:role/AppRuntimeRole",
+      "description": "Role configuration read"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::Role",
+        "ARN": "arn:aws:iam::111122223333:role/AppRuntimeRole"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0169",
+    "eventTime": "2026-10-24T11:36:20Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeDBInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "192.0.2.199",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "unknown-user",
+      "principalId": "SYNTHETIC:unknown-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+      "description": "Database inventory queried after role assumption"
+    },
+    "resources": [
+      {
+        "type": "AWS::RDS::DBInstance",
+        "ARN": "arn:aws:rds:us-east-1:111122223333:db:orders-db"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0170",
+    "eventTime": "2026-10-24T11:38:03Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "support-user",
+      "principalId": "SYNTHETIC:support-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/support-user",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/support-user"
+      }
+    ],
+    "responseElements": null,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true,
+    "errorCode": "AccessDenied"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0171",
+    "eventTime": "2026-10-24T11:40:03Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+      "description": "Instance inventory queried"
+    },
+    "resources": [
+      {
+        "type": "AWS::EC2::Instance",
+        "ARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0172",
+    "eventTime": "2026-10-24T11:40:20Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPublicAccessBlock",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::app-logs",
+      "description": "Public access block configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::app-logs"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0173",
+    "eventTime": "2026-10-24T11:44:27Z",
+    "eventSource": "signin.amazonaws.com",
+    "eventName": "ConsoleLogin",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/ops-admin",
+      "description": "Successful console login"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/ops-admin"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0174",
+    "eventTime": "2026-10-24T11:44:57Z",
+    "eventSource": "sts.amazonaws.com",
+    "eventName": "GetCallerIdentity",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:cloudtrail:us-east-1:111122223333:event",
+      "description": "Identity information requested"
+    },
+    "resources": [
+      {
+        "type": "AWS::STS::CallerIdentity",
+        "ARN": "arn:aws:cloudtrail:us-east-1:111122223333:event"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0175",
+    "eventTime": "2026-10-24T11:45:00Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListAttachedUserPolicies",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.11",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/ops-admin",
+      "description": "Attached policies listed"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/ops-admin"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0176",
+    "eventTime": "2026-10-24T11:45:00Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "DeactivateMFADevice",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "MFA device deactivated"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0177",
+    "eventTime": "2026-10-24T11:46:00Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "PutUserPolicy",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "ops-admin",
+      "principalId": "SYNTHETIC:ops-admin",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:iam::111122223333:user/finance-user",
+      "description": "Inline policy grants broad resource permissions"
+    },
+    "resources": [
+      {
+        "type": "AWS::IAM::User",
+        "ARN": "arn:aws:iam::111122223333:user/finance-user"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": false,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0178",
+    "eventTime": "2026-10-24T11:50:32Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "GetBucketPublicAccessBlock",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.10",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "userName": "app-runtime",
+      "principalId": "SYNTHETIC:app-runtime",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::company-reports",
+      "description": "Public access block configuration checked"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::company-reports"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "readOnly": true,
+    "synthetic": true
+  },
+  {
+    "eventVersion": "1.08",
+    "eventID": "synthetic-0179",
+    "eventTime": "2026-10-24T11:53:43Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "ListObjectsV2",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "198.51.100.12",
+    "userAgent": "aws-cli/2.15.0",
+    "userIdentity": {
+      "type": "IAMUser",
+      "userName": "finance-user",
+      "principalId": "SYNTHETIC:finance-user",
+      "accountId": "111122223333"
+    },
+    "requestParameters": {
+      "resource": "arn:aws:s3:::finance-archive",
+      "description": "Objects listed in approved bucket"
+    },
+    "resources": [
+      {
+        "type": "AWS::S3::Bucket",
+        "ARN": "arn:aws:s3:::finance-archive"
+      }
+    ],
+    "responseElements": {
+      "status": "Success"
+    },
+    "eventType": "AwsApiCall",
+    "managementEvent": false,
+    "readOnly": true,
+    "synthetic": true
+  }
+]

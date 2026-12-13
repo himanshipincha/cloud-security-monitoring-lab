@@ -1,0 +1,2 @@
+{"rule_id":"CLOUD-IAM-001","alert_name":"Wazuh Integration Test","severity":"MEDIUM","target_user":"wazuh-test-user","test_id":"WAZUH-E2E-001"}
+{"rule_id":"CLOUD-IAM-001","alert_name":"Wazuh Integration Test","severity":"MEDIUM","target_user":"wazuh-test-user","test_id":"WAZUH-E2E-002"}

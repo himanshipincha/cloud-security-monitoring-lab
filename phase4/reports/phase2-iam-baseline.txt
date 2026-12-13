@@ -1,0 +1,3 @@
+Events loaded: 179
+POTENTIAL IAM ALERT | target: temp-support | policy actor: unknown-user | key actor: unknown-user | elapsed seconds: 60 | policy event: synthetic-0047 | key event: synthetic-0048
+POTENTIAL IAM ALERT | target: developer02 | policy actor: ops-admin | key actor: ops-admin | elapsed seconds: 60 | policy event: synthetic-0149 | key event: synthetic-0151

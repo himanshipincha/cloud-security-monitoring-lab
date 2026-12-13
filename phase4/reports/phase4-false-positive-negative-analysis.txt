@@ -1,0 +1,14 @@
+
+===== FALSE NEGATIVES =====
+Events expected to be detected but missed:
+synthetic-0054 | Scenario: related_auth_failure | Severity: medium
+synthetic-0108 | Scenario: detection_validation | Severity: low
+
+===== FALSE POSITIVES =====
+Events detected but not expected:
+synthetic-0149 | Scenario: benign_change | Severity: low
+synthetic-0151 | Scenario: benign_change | Severity: low
+
+===== MISSED EVENTS BY SCENARIO =====
+related_auth_failure : 1
+detection_validation : 1

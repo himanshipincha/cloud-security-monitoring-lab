@@ -1,0 +1,30 @@
+[
+    {
+        "rule_id": "CLOUD-IAM-001",
+        "alert_name": "Potential IAM Privilege Escalation",
+        "severity": "MEDIUM",
+        "target_user": "temp-support",
+        "policy_actor": "unknown-user",
+        "key_creation_actor": "unknown-user",
+        "elapsed_seconds": 60,
+        "policy_event_id": "synthetic-0047",
+        "key_event_id": "synthetic-0048",
+        "policy_timestamp": "2026-10-24T09:12:00Z",
+        "key_timestamp": "2026-10-24T09:13:00Z",
+        "description": "A successful IAM policy attachment was followed by access key creation for the same user within five minutes."
+    },
+    {
+        "rule_id": "CLOUD-IAM-001",
+        "alert_name": "Potential IAM Privilege Escalation",
+        "severity": "MEDIUM",
+        "target_user": "developer02",
+        "policy_actor": "ops-admin",
+        "key_creation_actor": "ops-admin",
+        "elapsed_seconds": 60,
+        "policy_event_id": "synthetic-0149",
+        "key_event_id": "synthetic-0151",
+        "policy_timestamp": "2026-10-24T11:18:00Z",
+        "key_timestamp": "2026-10-24T11:19:00Z",
+        "description": "A successful IAM policy attachment was followed by access key creation for the same user within five minutes."
+    }
+]

@@ -1,0 +1,183 @@
+[
+    {
+        "rule_id": "CLOUD-CORR-001",
+        "alert_name": "IAM Privilege Change Followed by Sensitive S3 Access",
+        "severity": "HIGH",
+        "actor": "unknown-user",
+        "target_user": "temp-support",
+        "actor_differs_from_target": true,
+        "event_ids": [
+            "synthetic-0047",
+            "synthetic-0048",
+            "synthetic-0050",
+            "synthetic-0053"
+        ],
+        "event_sequence": [
+            {
+                "event_id": "synthetic-0047",
+                "event_name": "AttachUserPolicy",
+                "timestamp": "2026-10-24T09:12:00Z",
+                "actor": "unknown-user",
+                "resource": "arn:aws:iam::111122223333:user/temp-support"
+            },
+            {
+                "event_id": "synthetic-0048",
+                "event_name": "CreateAccessKey",
+                "timestamp": "2026-10-24T09:13:00Z",
+                "actor": "unknown-user",
+                "resource": "arn:aws:iam::111122223333:user/temp-support"
+            },
+            {
+                "event_id": "synthetic-0050",
+                "event_name": "ListBuckets",
+                "timestamp": "2026-10-24T09:15:00Z",
+                "actor": "temp-support",
+                "resource": "arn:aws:s3:::company-reports"
+            },
+            {
+                "event_id": "synthetic-0053",
+                "event_name": "GetObject",
+                "timestamp": "2026-10-24T09:16:00Z",
+                "actor": "temp-support",
+                "resource": "arn:aws:s3:::finance-archive/payroll-q3.csv"
+            }
+        ],
+        "description": "Successful IAM privilege modification and access-key creation were followed by sensitive S3 object access by the target user."
+    },
+    {
+        "rule_id": "CLOUD-CORR-002",
+        "alert_name": "IAM Policy Change Followed by Backup Object Deletion",
+        "severity": "CRITICAL",
+        "actor": "ops-admin",
+        "target_user": "backup-service",
+        "target_bucket": "finance-archive",
+        "successful_deletions": 2,
+        "denied_deletions": 2,
+        "event_ids": [
+            "synthetic-0131",
+            "synthetic-0133",
+            "synthetic-0134",
+            "synthetic-0135",
+            "synthetic-0136"
+        ],
+        "event_sequence": [
+            {
+                "event_id": "synthetic-0131",
+                "event_name": "PutUserPolicy",
+                "timestamp": "2026-10-24T10:55:00Z",
+                "actor": "ops-admin",
+                "resource": "arn:aws:iam::111122223333:user/backup-service",
+                "result": "SUCCESS"
+            },
+            {
+                "event_id": "synthetic-0133",
+                "event_name": "DeleteObject",
+                "timestamp": "2026-10-24T10:56:00Z",
+                "actor": "backup-service",
+                "resource": "arn:aws:s3:::finance-archive/backup-0.tar",
+                "result": "DENIED"
+            },
+            {
+                "event_id": "synthetic-0134",
+                "event_name": "DeleteObject",
+                "timestamp": "2026-10-24T10:57:00Z",
+                "actor": "backup-service",
+                "resource": "arn:aws:s3:::finance-archive/backup-1.tar",
+                "result": "DENIED"
+            },
+            {
+                "event_id": "synthetic-0135",
+                "event_name": "DeleteObject",
+                "timestamp": "2026-10-24T10:58:00Z",
+                "actor": "backup-service",
+                "resource": "arn:aws:s3:::finance-archive/backup-2.tar",
+                "result": "SUCCESS"
+            },
+            {
+                "event_id": "synthetic-0136",
+                "event_name": "DeleteObject",
+                "timestamp": "2026-10-24T10:59:00Z",
+                "actor": "backup-service",
+                "resource": "arn:aws:s3:::finance-archive/backup-3.tar",
+                "result": "SUCCESS"
+            }
+        ],
+        "description": "A successful IAM inline policy modification allowing backup object deletion was followed by backup deletion activity by the target user."
+    },
+    {
+        "rule_id": "CLOUD-CORR-003",
+        "alert_name": "MFA Deactivation Followed by Broad IAM Policy Change",
+        "severity": "HIGH",
+        "actor": "ops-admin",
+        "target": "finance-user",
+        "time_window_minutes": 10,
+        "elapsed_seconds": 60.0,
+        "event_ids": [
+            "synthetic-0176",
+            "synthetic-0177"
+        ],
+        "event_sequence": [
+            {
+                "event_id": "synthetic-0176",
+                "event_name": "DeactivateMFADevice",
+                "timestamp": "2026-10-24T11:45:00Z",
+                "status": "SUCCESS"
+            },
+            {
+                "event_id": "synthetic-0177",
+                "event_name": "PutUserPolicy",
+                "timestamp": "2026-10-24T11:46:00Z",
+                "status": "SUCCESS"
+            }
+        ],
+        "description": "The same actor successfully deactivated MFA and then applied an inline policy described as granting broad resource permissions to the same user."
+    },
+    {
+        "rule_id": "CLOUD-CORR-004",
+        "alert_name": "Potential Role Assumption Followed by Multi-Service Discovery",
+        "severity": "HIGH",
+        "actor": "unknown-user",
+        "target_role": "arn:aws:iam::111122223333:role/AppRuntimeRole",
+        "source_ip": "192.0.2.199",
+        "time_window_minutes": 5,
+        "discovery_services": [
+            "EC2",
+            "RDS"
+        ],
+        "event_ids": [
+            "synthetic-0166",
+            "synthetic-0167",
+            "synthetic-0169"
+        ],
+        "event_sequence": [
+            {
+                "event_id": "synthetic-0166",
+                "event_name": "AssumeRole",
+                "timestamp": "2026-10-24T11:35:00Z",
+                "service": "STS",
+                "actor": "unknown-user",
+                "resource": "arn:aws:iam::111122223333:role/AppRuntimeRole",
+                "status": "SUCCESS"
+            },
+            {
+                "event_id": "synthetic-0167",
+                "event_name": "DescribeInstances",
+                "timestamp": "2026-10-24T11:35:40Z",
+                "service": "EC2",
+                "actor": "unknown-user",
+                "resource": "arn:aws:ec2:us-east-1:111122223333:instance/i-0abc123def4567890",
+                "status": "SUCCESS"
+            },
+            {
+                "event_id": "synthetic-0169",
+                "event_name": "DescribeDBInstances",
+                "timestamp": "2026-10-24T11:36:20Z",
+                "service": "RDS",
+                "actor": "unknown-user",
+                "resource": "arn:aws:rds:us-east-1:111122223333:db:orders-db",
+                "status": "SUCCESS"
+            }
+        ],
+        "description": "A successful role assumption was followed by successful resource discovery across multiple cloud services using the same actor and source IP within the configured time window."
+    }
+]

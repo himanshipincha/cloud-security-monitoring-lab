@@ -1,0 +1,10 @@
+
+===== DETECTION EVALUATION =====
+Events evaluated: 179
+Detected event IDs: 26
+True Positives (TP): 24
+False Positives (FP): 2
+False Negatives (FN): 2
+True Negatives (TN): 151
+Precision: 92.31%
+Recall: 92.31%

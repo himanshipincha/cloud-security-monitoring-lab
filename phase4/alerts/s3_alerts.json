@@ -1,0 +1,43 @@
+[
+    {
+        "rule_id": "CLOUD-S3-001",
+        "alert_name": "Potential Public S3 Exposure",
+        "severity": "HIGH",
+        "actor": "developer02",
+        "bucket": "company-reports",
+        "source_ip": "198.51.100.11",
+        "event_id": "synthetic-0106",
+        "timestamp": "2026-10-24T10:25:00Z",
+        "description": "A successful bucket policy change indicates that public read access was permitted."
+    },
+    {
+        "rule_id": "CLOUD-S3-002",
+        "alert_name": "External Object Access After Exposure",
+        "severity": "CRITICAL",
+        "actor": "unknown-external",
+        "bucket": "company-reports",
+        "object_resource": "arn:aws:s3:::company-reports/quarterly-summary.pdf",
+        "source_ip": "192.0.2.199",
+        "policy_event_id": "synthetic-0106",
+        "access_event_id": "synthetic-0109",
+        "elapsed_seconds": 240,
+        "description": "An external actor accessed an object after a public-read bucket policy change."
+    },
+    {
+        "rule_id": "CLOUD-S3-003",
+        "alert_name": "Suspicious Backup Deletion Activity",
+        "severity": "HIGH",
+        "actor": "backup-service",
+        "bucket": "finance-archive",
+        "total_attempts": 4,
+        "successful_deletions": 2,
+        "failed_deletions": 2,
+        "event_ids": [
+            "synthetic-0133",
+            "synthetic-0134",
+            "synthetic-0135",
+            "synthetic-0136"
+        ],
+        "description": "Multiple backup deletion operations were detected within five minutes."
+    }
+]
